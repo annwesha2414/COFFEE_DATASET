@@ -33,6 +33,15 @@ This project focuses on analyzing a Coffee Shop dataset using Python. It include
 - Data visualization through graphs.
 - Exploratory data analysis.
 
+📊 Project Highlights
+
+- Analyzed a coffee shop dataset containing 600 records.
+- Performed data cleaning and preprocessing.
+- Identified errors and inconsistencies in the dataset.
+- Used Pandas for data manipulation and analysis.
+- Created graphs and visualizations using Matplotlib.
+- Compared raw and cleaned datasets.
+
 🎓 Project Background
 
 Developed as part of an internship project to gain practical experience in Python-based data analysis.
